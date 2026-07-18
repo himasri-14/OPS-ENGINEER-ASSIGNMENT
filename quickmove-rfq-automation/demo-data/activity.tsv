@@ -1,0 +1,39 @@
+Time	Event	RFQ	Details
+2026-07-16T04:30:00Z	RFQ sent	[QM-RFQ-MVE-1024-V01]	RFQ sent to Atlas Relocations
+2026-07-16T05:07:00Z	RFQ sent	[QM-RFQ-MVE-1024-V02]	RFQ sent to SwiftCrate Logistics
+2026-07-16T05:44:00Z	RFQ sent	[QM-RFQ-MVE-1024-V03]	RFQ sent to MoveMint Premium
+2026-07-16T06:00:00Z	Reply received	[QM-RFQ-MVE-1024-V01]	Reply received from rfq@atlasrelocations.example
+2026-07-16T06:21:00Z	RFQ sent	[QM-RFQ-MVE-1024-V05]	RFQ sent to SafeStack Transport
+2026-07-16T06:58:00Z	RFQ sent	[QM-RFQ-MVE-1025-V01]	RFQ sent to Atlas Relocations
+2026-07-16T07:35:00Z	Send failed	[QM-RFQ-MVE-1025-V03]	RFQ to MoveMint Premium failed, safe retry available
+2026-07-16T08:12:00Z	RFQ sent	[QM-RFQ-MVE-1026-V01]	RFQ sent to Atlas Relocations
+2026-07-16T08:49:00Z	RFQ sent	[QM-RFQ-MVE-1026-V06]	RFQ sent to Piano Lane
+2026-07-16T09:26:00Z	RFQ sent	[QM-RFQ-MVE-1027-V02]	RFQ sent to SwiftCrate Logistics
+2026-07-16T09:42:00Z	Reply received	[QM-RFQ-MVE-1026-V01]	Reply received from rfq@atlasrelocations.example
+2026-07-16T10:03:00Z	RFQ sent	[QM-RFQ-MVE-1028-V01]	RFQ sent to Atlas Relocations
+2026-07-16T10:40:00Z	RFQ sent	[QM-RFQ-MVE-1029-V01]	RFQ sent to Atlas Relocations
+2026-07-16T11:17:00Z	Send failed	[QM-RFQ-MVE-1029-V02]	RFQ to SwiftCrate Logistics failed, safe retry available
+2026-07-16T11:44:00Z	Follow-up sent	[QM-RFQ-MVE-1024-V03]	One follow-up sent to MoveMint Premium
+2026-07-16T11:54:00Z	RFQ sent	[QM-RFQ-MVE-1029-V03]	RFQ sent to MoveMint Premium
+2026-07-16T12:31:00Z	RFQ sent	[QM-RFQ-MVE-1029-V05]	RFQ sent to SafeStack Transport
+2026-07-16T13:08:00Z	RFQ sent	[QM-RFQ-MVE-1030-V01]	RFQ sent to Atlas Relocations
+2026-07-16T13:24:00Z	Reply received	[QM-RFQ-MVE-1029-V03]	Reply received from ops@movemint.example
+2026-07-16T13:45:00Z	RFQ sent	[QM-RFQ-MVE-1030-V06]	RFQ sent to Piano Lane
+2026-07-16T14:22:00Z	RFQ sent	[QM-RFQ-MVE-1031-V02]	RFQ sent to SwiftCrate Logistics
+2026-07-16T14:59:00Z	Send failed	[QM-RFQ-MVE-1031-V03]	RFQ to MoveMint Premium failed, safe retry available
+2026-07-16T15:36:00Z	RFQ sent	[QM-RFQ-MVE-1032-V01]	RFQ sent to Atlas Relocations
+2026-07-16T16:13:00Z	RFQ sent	[QM-RFQ-MVE-1032-V02]	RFQ sent to SwiftCrate Logistics
+2026-07-16T16:50:00Z	RFQ sent	[QM-RFQ-MVE-1032-V03]	RFQ sent to MoveMint Premium
+2026-07-16T17:06:00Z	Reply received	[QM-RFQ-MVE-1032-V01]	Reply received from rfq@atlasrelocations.example
+2026-07-16T17:27:00Z	RFQ sent	[QM-RFQ-MVE-1032-V05]	RFQ sent to SafeStack Transport
+2026-07-16T18:03:00Z	Follow-up sent	[QM-RFQ-MVE-1028-V01]	One follow-up sent to Atlas Relocations
+2026-07-16T21:08:00Z	Follow-up sent	[QM-RFQ-MVE-1030-V01]	One follow-up sent to Atlas Relocations
+2026-07-16T21:26:00Z	Follow-up sent	[QM-RFQ-MVE-1027-V02]	One follow-up sent to SwiftCrate Logistics
+2026-07-16T22:21:00Z	Follow-up sent	[QM-RFQ-MVE-1024-V05]	One follow-up sent to SafeStack Transport
+2026-07-16T22:50:00Z	Follow-up sent	[QM-RFQ-MVE-1032-V03]	One follow-up sent to MoveMint Premium
+2026-07-17T06:03:00Z	Escalation required	[QM-RFQ-MVE-1028-V01]	Atlas Relocations missed the final deadline
+2026-07-17T09:27:00Z	Follow-up sent	[QM-RFQ-MVE-1032-V05]	One follow-up sent to SafeStack Transport
+2026-07-17T10:21:00Z	Escalation required	[QM-RFQ-MVE-1024-V05]	SafeStack Transport missed the final deadline
+2026-07-17T13:45:00Z	Follow-up sent	[QM-RFQ-MVE-1030-V06]	One follow-up sent to Piano Lane
+2026-07-17T21:27:00Z	Escalation required	[QM-RFQ-MVE-1032-V05]	SafeStack Transport missed the final deadline
+2026-07-18T01:45:00Z	Escalation required	[QM-RFQ-MVE-1030-V06]	Piano Lane missed the final deadline

@@ -1,0 +1,7 @@
+Vendor ID	Vendor	Email	Eligibility
+V01	Atlas Relocations	rfq@atlasrelocations.example	Covers Bengaluru, Pune, Mumbai, Hyderabad; 8h quote SLA; packing; insured; up to 3BHK
+V02	SwiftCrate Logistics	quotes@swiftcrate.example	Covers Bengaluru, Pune, Chennai; 12h quote SLA; packing; insured; up to 2BHK
+V03	MoveMint Premium	ops@movemint.example	Covers Bengaluru, Pune, Mumbai; 6h quote SLA; packing; insured; up to 3BHK
+V04	Neighbourhood Movers	dispatch@neighbourhood.example	Covers Bengaluru; 4h quote SLA; packing; not insured; up to 2BHK
+V05	SafeStack Transport	bookings@safestack.example	Covers Bengaluru, Pune; 16h quote SLA; packing; insured; up to 2BHK
+V06	Piano Lane	hello@pianolane.example	Covers Mumbai, Pune; 24h quote SLA; no packing; insured; up to 1BHK
