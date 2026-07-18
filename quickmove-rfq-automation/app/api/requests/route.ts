@@ -1,0 +1,2 @@
+import { requireSession } from "../../../lib/session"; import { runtime } from "../../../lib/live-store";
+export async function GET(request:Request){try{const id=requireSession(request),r=await runtime().DB.prepare("SELECT rfq_id,state,vendor_email,response_deadline,final_deadline FROM rfq_automation_metadata WHERE connection_id=? ORDER BY updated_at DESC").bind(id).all();return Response.json({requests:r.results});}catch{return Response.json({requests:[]});}}

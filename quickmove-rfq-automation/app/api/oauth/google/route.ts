@@ -1,0 +1,2 @@
+import { oauthUrl, pkceVerifier } from "../../../../lib/google"; import { runtime, saveOAuthState } from "../../../../lib/live-store";
+export async function GET() { const e=runtime() as unknown as Record<string,string>; if(!e.GOOGLE_CLIENT_ID||!e.GOOGLE_REDIRECT_URI) return Response.json({error:"Connect Google is not configured for this workspace."},{status:503}); const state=crypto.randomUUID(),verifier=pkceVerifier(); await saveOAuthState(state,verifier,"/"); return Response.redirect(await oauthUrl(e,state,verifier)); }

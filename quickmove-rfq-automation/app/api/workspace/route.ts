@@ -1,0 +1,2 @@
+import { requireSession } from "../../../lib/session"; import { connection } from "../../../lib/live-store";
+export async function GET(request:Request){try{const c=await connection(requireSession(request));if(!c)return Response.json({connected:false});return Response.json({connected:true,email:c.owner_email,trackerUrl:c.tracker_id?`https://docs.google.com/spreadsheets/d/${c.tracker_id}`:null});}catch{return Response.json({connected:false});}}

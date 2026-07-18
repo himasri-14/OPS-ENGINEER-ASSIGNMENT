@@ -1,0 +1,2 @@
+export const requiredConfig=["GOOGLE_CLIENT_ID","GOOGLE_CLIENT_SECRET","GOOGLE_REDIRECT_URI","TOKEN_ENCRYPTION_KEY_BASE64","SCHEDULER_SECRET"] as const;
+export function requireConfig(env:Record<string,unknown>){const missing=requiredConfig.filter(key=>!env[key]);if(missing.length)throw new Error(`Missing deployment configuration: ${missing.join(", ")}`);return env as Record<(typeof requiredConfig)[number],string>;}
